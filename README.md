@@ -1,4 +1,4 @@
-# Coffeeiq
+# CoffeeIQ
 
 Coffeeiq in full is coffee intelligence which is an object-oriented decision-support dashboard for Uganda coffee export price forecasting and revenue-risk analytics.
 ,
