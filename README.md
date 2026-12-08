@@ -92,8 +92,8 @@ extrapolation ended up being the stronger benchmarks because they were consisten
 
 - It focuses on a single commodity (coffee) and a single exporter-share parameter rather than
   multi-commodity and multi-actor modelling.
-- Monte Carlo risk assumes Gaussian (normally distibuted) residual shocks around the fitted trend and yet real coffee price shocks have heavier tails, which would widen the VaR estimate further.
-- Since Foreign exchange rate integration depends on a third-party free Appliction Programming Interface with no Service Level Agreement, the offline fallback rate has to be updated manually from time to time to stay aligned with live market rates.
+- Monte Carlo risk assumes Gaussian (normally distributed) residual shocks around the fitted trend and yet real coffee price shocks have heavier tails, which would widen the VaR estimate further.
+- Since Foreign exchange rate integration depends on a third-party free Application Programming Interface with no Service Level Agreement, the offline fallback rate has to be updated manually from time to time to stay aligned with live market rates.
 
 ## AI-use declaration
 
